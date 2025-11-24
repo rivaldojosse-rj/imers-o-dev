@@ -1,0 +1,350 @@
+[
+  {
+    "nome": "TypeScript",
+    "descricao": "Um superset de JavaScript que adiciona tipagem estática opcional, compilando para JavaScript puro.",
+    "data_criacao": "2012",
+    "link": "https://www.typescriptlang.org/",
+    "tags": [
+      "Linguagem de Programação",
+      "Frontend",
+      "Backend",
+      "Tipagem Estática"
+    ],
+    "imagens": [
+        "https://images.unsplash.com/photo-1618335829737-256112a25a6c?w=500&h=300&fit=crop",
+        "https://images.unsplash.com/photo-1581276879432-15e0ab4e58c8?w=500&h=300&fit=crop",
+        "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?w=500&h=300&fit=crop"
+    ]
+  },
+  {
+    "nome": "Go (Golang)",
+    "descricao": "Linguagem de programação compilada e eficiente, desenvolvida pelo Google, focada em concorrência e sistemas.",
+    "data_criacao": "2009",
+    "link": "https://golang.org/",
+    "tags": [
+      "Linguagem de Programação",
+      "Backend",
+      "Concorrência",
+      "Sistemas"
+    ],
+    "imagens": [
+        "https://images.unsplash.com/photo-1583412333989-9d11e5f8a7a0?w=500&h=300&fit=crop",
+        "https://images.unsplash.com/photo-1627398242454-45a1465c2479?w=500&h=300&fit=crop",
+        "https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=500&h=300&fit=crop"
+    ]
+  },
+  {
+    "nome": "Kotlin",
+    "descricao": "Linguagem de programação moderna, estaticamente tipada, que roda na JVM e é a linguagem preferida para desenvolvimento Android.",
+    "data_criacao": "2011",
+    "link": "https://kotlinlang.org/",
+    "tags": [
+      "Linguagem de Programação",
+      "Mobile",
+      "Backend",
+      "JVM"
+    ],
+    "imagens": [
+        "https://images.unsplash.com/photo-1607936034169-5c4e5a1b3a3a?w=500&h=300&fit=crop",
+        "https://images.unsplash.com/photo-1607936034169-5c4e5a1b3a3a?w=500&h=300&fit=crop",
+        "https://images.unsplash.com/photo-1607936034169-5c4e5a1b3a3a?w=500&h=300&fit=crop"
+    ]
+  },
+  {
+    "nome": "Rust",
+    "descricao": "Linguagem de programação que foca em segurança de memória e alta performance, ideal para desenvolvimento de baixo nível.",
+    "data_criacao": "2010",
+    "link": "https://www.rust-lang.org/",
+    "tags": [
+      "Linguagem de Programação",
+      "Sistemas",
+      "Performance",
+      "Baixo Nível"
+    ]
+  },
+  {
+    "nome": "React",
+    "descricao": "Biblioteca JavaScript declarativa para construir interfaces de usuário baseadas em componentes.",
+    "data_criacao": "2013",
+    "link": "https://react.dev/",
+    "tags": [
+      "Biblioteca",
+      "Frontend",
+      "UI",
+      "SPA"
+    ]
+  },
+  {
+    "nome": "Vue.js",
+    "descricao": "Framework progressivo JavaScript para construir interfaces de usuário de forma incremental e adaptável.",
+    "data_criacao": "2014",
+    "link": "https://vuejs.org/",
+    "tags": [
+      "Framework",
+      "Frontend",
+      "Interface de Usuário"
+    ]
+  },
+  {
+    "nome": "Angular",
+    "descricao": "Plataforma completa e robusta baseada em TypeScript para o desenvolvimento de aplicações single-page (SPA).",
+    "data_criacao": "2010",
+    "link": "https://angular.io/",
+    "tags": [
+      "Framework",
+      "Frontend",
+      "TypeScript",
+      "SPA"
+    ]
+  },
+  {
+    "nome": "Node.js",
+    "descricao": "Ambiente de execução de JavaScript server-side, assíncrono e orientado a eventos, construído no motor V8 do Chrome.",
+    "data_criacao": "2009",
+    "link": "https://nodejs.org/",
+    "tags": [
+      "Runtime",
+      "Backend",
+      "Servidor",
+      "JavaScript"
+    ]
+  },
+  {
+    "nome": "Docker",
+    "descricao": "Plataforma para empacotar, distribuir e rodar aplicações em containers leves e isolados.",
+    "data_criacao": "2013",
+    "link": "https://www.docker.com/",
+    "tags": [
+      "DevOps",
+      "Conteinerização",
+      "Ferramenta",
+      "Infraestrutura"
+    ]
+  },
+  {
+    "nome": "Kubernetes (K8s)",
+    "descricao": "Sistema de código aberto para automatizar a implantação, escalonamento e gerenciamento de aplicações em containers.",
+    "data_criacao": "2014",
+    "link": "https://kubernetes.io/",
+    "tags": [
+      "DevOps",
+      "Orquestração",
+      "Containers",
+      "Nuvem"
+    ]
+  },
+  {
+    "nome": "AWS Lambda",
+    "descricao": "Serviço de computação serverless que executa código em resposta a eventos sem provisionamento ou gerenciamento de servidores.",
+    "data_criacao": "2014",
+    "link": "https://aws.amazon.com/lambda/",
+    "tags": [
+      "Cloud Computing",
+      "Serverless",
+      "Backend",
+      "AWS"
+    ]
+  },
+  {
+    "nome": "PostgreSQL",
+    "descricao": "Sistema de gerenciamento de banco de dados relacional open source conhecido por sua robustez e conformidade com padrões SQL.",
+    "data_criacao": "1996",
+    "link": "https://www.postgresql.org/",
+    "tags": [
+      "Banco de Dados",
+      "SQL",
+      "Relacional",
+      "Open Source"
+    ]
+  },
+  {
+    "nome": "MongoDB",
+    "descricao": "Banco de dados NoSQL orientado a documentos, que oferece alta flexibilidade e escalabilidade horizontal.",
+    "data_criacao": "2009",
+    "link": "https://www.mongodb.com/",
+    "tags": [
+      "Banco de Dados",
+      "NoSQL",
+      "Documentos",
+      "Escalabilidade"
+    ]
+  },
+  {
+    "nome": "Redis",
+    "descricao": "Servidor de estrutura de dados em memória, frequentemente usado como cache, broker de mensagens e banco de dados NoSQL.",
+    "data_criacao": "2009",
+    "link": "https://redis.io/",
+    "tags": [
+      "Banco de Dados",
+      "Cache",
+      "Mensageria",
+      "Em Memória"
+    ]
+  },
+  {
+    "nome": "Terraform",
+    "descricao": "Ferramenta de Infraestrutura como Código (IaC) que permite provisionar e gerenciar recursos de nuvem de forma declarativa.",
+    "data_criacao": "2014",
+    "link": "https://www.terraform.io/",
+    "tags": [
+      "DevOps",
+      "IaC",
+      "Nuvem",
+      "Automação"
+    ]
+  },
+  {
+    "nome": "Git",
+    "descricao": "Sistema de controle de versão distribuído amplamente utilizado para rastrear mudanças no código-fonte durante o desenvolvimento.",
+    "data_criacao": "2005",
+    "link": "https://git-scm.com/",
+    "tags": [
+      "Controle de Versão",
+      "Ferramenta",
+      "Desenvolvimento"
+    ]
+  },
+  {
+    "nome": "Spring Boot",
+    "descricao": "Framework que simplifica a configuração e o desenvolvimento de aplicações stand-alone e baseadas em microserviços com Spring (Java).",
+    "data_criacao": "2014",
+    "link": "https://spring.io/projects/spring-boot",
+    "tags": [
+      "Framework",
+      "Backend",
+      "Microserviços",
+      "JVM"
+    ]
+  },
+  {
+    "nome": "Apache Kafka",
+    "descricao": "Plataforma de streaming de eventos distribuída e de alta performance, usada para pipelines de dados e aplicações em tempo real.",
+    "data_criacao": "2011",
+    "link": "https://kafka.apache.org/",
+    "tags": [
+      "Mensageria",
+      "Streaming",
+      "Big Data",
+      "Distribuição"
+    ]
+  },
+  {
+    "nome": "Flutter",
+    "descricao": "Kit de ferramentas UI do Google para construir aplicações compiladas nativamente para mobile, web e desktop a partir de um único código-fonte.",
+    "data_criacao": "2017",
+    "link": "https://flutter.dev/",
+    "tags": [
+      "Framework",
+      "Mobile",
+      "Cross-platform",
+      "UI"
+    ]
+  },
+  {
+    "nome": "Swift",
+    "descricao": "Linguagem de programação multiparadigma desenvolvida pela Apple para iOS, macOS, watchOS, tvOS e Linux.",
+    "data_criacao": "2014",
+    "link": "https://www.swift.org/",
+    "tags": [
+      "Linguagem de Programação",
+      "Mobile",
+      "Apple",
+      "Performance"
+    ]
+  },
+  {
+    "nome": "GraphQL",
+    "descricao": "Linguagem de consulta para APIs desenvolvida pelo Facebook, que permite aos clientes solicitar exatamente os dados de que precisam.",
+    "data_criacao": "2015",
+    "link": "https://graphql.org/",
+    "tags": [
+      "API",
+      "Protocolo",
+      "Backend",
+      "Frontend"
+    ]
+  },
+  {
+    "nome": "Svelte",
+    "descricao": "Compilador de componentes que converte código declarativo em DOM manipulations eficientes em tempo de build, em vez de runtime.",
+    "data_criacao": "2016",
+    "link": "https://svelte.dev/",
+    "tags": [
+      "Framework",
+      "Frontend",
+      "Compilador",
+      "Performance"
+    ]
+  },
+  {
+    "nome": "Jenkins",
+    "descricao": "Servidor de automação open source focado em Continuous Integration e Continuous Delivery (CI/CD).",
+    "data_criacao": "2011",
+    "link": "https://www.jenkins.io/",
+    "tags": [
+      "DevOps",
+      "CI/CD",
+      "Automação",
+      "Ferramenta"
+    ]
+  },
+  {
+    "nome": "Solidity",
+    "descricao": "Linguagem de programação orientada a contratos para implementação de Smart Contracts na Ethereum e outras blockchains compatíveis com EVM.",
+    "data_criacao": "2014",
+    "link": "https://docs.soliditylang.org/",
+    "tags": [
+      "Blockchain",
+      "Web3",
+      "Linguagem de Programação",
+      "Smart Contracts"
+    ]
+  },
+  {
+    "nome": "TensorFlow",
+    "descricao": "Biblioteca de código aberto para computação numérica e machine learning em grande escala, desenvolvida pelo Google.",
+    "data_criacao": "2015",
+    "link": "https://www.tensorflow.org/",
+    "tags": [
+      "Machine Learning",
+      "Inteligência Artificial",
+      "Biblioteca",
+      "Big Data"
+    ]
+  },
+  {
+    "nome": "JavaScript",
+    "descricao": "Linguagem de programação interpretada de alto nível, caracterizada por ser dinâmica, de tipagem fraca e multiparadigma. Juntamente com HTML e CSS, é uma das três principais tecnologias da World Wide Web.",
+    "data_criacao": "1995",
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript",
+    "tags": ["Linguagem de Programação", "Frontend", "Backend", "Web"]
+  },
+  {
+    "nome": "Python",
+    "descricao": "Linguagem de programação de alto nível, interpretada, de script, imperativa, orientada a objetos, funcional, de tipagem dinâmica e forte.",
+    "data_criacao": "1991",
+    "link": "https://www.python.org/",
+    "tags": ["Linguagem de Programação", "Backend", "Data Science", "IA"]
+  },
+  {
+    "nome": "Java",
+    "descricao": "Linguagem de programação orientada a objetos, popular para aplicações corporativas, web e mobile (Android).",
+    "data_criacao": "1995",
+    "link": "https://www.java.com/",
+    "tags": ["Linguagem de Programação", "Backend", "Mobile", "Corporativo"]
+  },
+  {
+    "nome": "C#",
+    "descricao": "Linguagem de programação moderna, orientada a objetos, desenvolvida pela Microsoft como parte da plataforma .NET.",
+    "data_criacao": "2000",
+    "link": "https://docs.microsoft.com/en-us/dotnet/csharp/",
+    "tags": ["Linguagem de Programação", "Backend", "Windows", ".NET"]
+  },
+  {
+    "nome": "C++",
+    "descricao": "Linguagem de programação de médio nível, poderosa e flexível, usada em sistemas operacionais, jogos e software de alta performance.",
+    "data_criacao": "1985",
+    "link": "https://isocpp.org/",
+    "tags": ["Linguagem de Programação", "Sistemas", "Jogos", "Performance"]
+  }
+]
